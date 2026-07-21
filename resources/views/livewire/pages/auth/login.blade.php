@@ -29,11 +29,11 @@ new #[Layout('layouts.guest')] class extends Component
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
     <form wire:submit="login">
-        <!-- Email Address -->
+        <!-- Phone -->
         <div>
-            <x-input-label for="email" :value="__('Email')" />
-            <x-text-input wire:model="form.email" id="email" class="block mt-1 w-full" type="email" name="email" required autofocus autocomplete="username" />
-            <x-input-error :messages="$errors->get('form.email')" class="mt-2" />
+            <x-input-label for="phone" :value="__('Phone')" />
+            <x-text-input wire:model="form.phone" id="phone" class="block mt-1 w-full" type="tel" name="phone" required autofocus autocomplete="tel" />
+            <x-input-error :messages="$errors->get('form.phone')" class="mt-2" />
         </div>
 
         <!-- Password -->
