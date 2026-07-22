@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-class Restaurants extends Model
+class Restaurant extends Model
 {
     protected $fillable = [
         'user_id',
@@ -53,8 +53,8 @@ class Restaurants extends Model
         return $this->hasMany(Order::class);
     }
 
-    public function orders(): HasMany
+    public function subscriptions(): HasMany
     {
-        return $this->hasMany(Order::class);
+        return $this->hasMany(Subscription::class);
     }
 }

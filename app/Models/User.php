@@ -52,6 +52,6 @@ class User extends Authenticatable
 
     public function restaurants(): HasMany
     {
-        return $this->hasMany(Restaurants::class);
+        return $this->hasMany(Restaurant::class);
     }
 }
