@@ -13,7 +13,7 @@ class Plan extends Model
         'duration_days',
         'max_products',
         'max_categories',
-        'status',
+        'is_active',
     ];
 
     protected function casts(): array
@@ -23,7 +23,7 @@ class Plan extends Model
             'duration_days' => 'integer',
             'max_products' => 'integer',
             'max_categories' => 'integer',
-            'status' => 'boolean',
+            'is_active' => 'boolean',
         ];
     }
 

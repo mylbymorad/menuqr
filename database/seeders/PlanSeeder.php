@@ -19,7 +19,7 @@ class PlanSeeder extends Seeder
             'duration_days' => 30,
             'max_products' => 20,
             'max_categories' => 5,
-            'status' => true,
+            'is_active' => true,
         ]);
 
         Plan::create([
@@ -28,16 +28,16 @@ class PlanSeeder extends Seeder
             'duration_days' => 30,
             'max_products' => 100,
             'max_categories' => 20,
-            'status' => true,
+            'is_active' => true,
         ]);
 
         Plan::create([
             'name' => 'Pro',
             'price' => 1000000,
             'duration_days' => 30,
-            'max_products' => -1,
-            'max_categories' => -1,
-            'status' => true,
+//            'max_products' => -1,
+//            'max_categories' => -1,
+            'is_active' => true,
         ]);
     }
 }
